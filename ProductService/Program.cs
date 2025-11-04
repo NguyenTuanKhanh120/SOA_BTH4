@@ -7,6 +7,9 @@ using ProductService.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
+
+// thêm ở trc token Bearer để xác thực vào và thêm hoặc xem sản phẩm
+
 // 1. Thêm DbContext (SQL Server)
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));

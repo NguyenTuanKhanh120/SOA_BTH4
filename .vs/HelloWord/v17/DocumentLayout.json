@@ -3,7 +3,124 @@
   "WorkspaceRootPath": "D:\\ASP_SOA\\BTH1\\HelloWord\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/QLiSP/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+      "AbsoluteMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|d:\\asp_soa\\bth1\\helloword\\productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|solutionrelative:productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|d:\\asp_soa\\bth1\\helloword\\productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|solutionrelative:productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|d:\\asp_soa\\bth1\\helloword\\productservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|solutionrelative:productservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\services\\productclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\services\\productclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\services\\iproductclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\services\\iproductclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|d:\\asp_soa\\bth1\\helloword\\orderservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80D3237-A4D9-4A15-957E-826F3B79277A}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|d:\\asp_soa\\bth1\\helloword\\productservice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|solutionrelative:productservice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|d:\\asp_soa\\bth1\\helloword\\productservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|solutionrelative:productservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|d:\\asp_soa\\bth1\\helloword\\productservice\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A88CB924-317A-4EF0-A093-62A6BE4B88FC}|ProductService\\ProductService.csproj|solutionrelative:productservice\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\middleware\\jwtmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\middleware\\jwtmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\helpers\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\helpers\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\helpers\\hashhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\helpers\\hashhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|d:\\asp_soa\\bth1\\helloword\\helloword\\helloword.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{FDFA0FDE-641C-479C-BEFB-053E574CAA62}|HelloWord\\HelloWord.csproj|solutionrelative:helloword\\helloword.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     }
   ],
   "DocumentGroupContainers": [
@@ -13,17 +130,379 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "dbo.Products [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/QLiSP/True/SqlTable/dbo.Products.sql",
-              "ToolTip": "dbo.Products [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-21T14:53:12.755Z",
+              "DocumentIndex": 3,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderService\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderService\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:50:46.87Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderService\\appsettings.json",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\appsettings.json",
+              "RelativeToolTip": "OrderService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T13:50:00.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OrderService\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "OrderService\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:47:40.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductService\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProductService\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:46:20.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductService\\appsettings.json",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\appsettings.json",
+              "RelativeToolTip": "ProductService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T12:46:33.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Program.cs",
+              "RelativeDocumentMoniker": "ProductService\\Program.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Program.cs",
+              "RelativeToolTip": "ProductService\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:58:16.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Program.cs",
+              "RelativeDocumentMoniker": "OrderService\\Program.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Program.cs",
+              "RelativeToolTip": "OrderService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:49:46.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductClient.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Services\\ProductClient.cs",
+              "RelativeDocumentMoniker": "OrderService\\Services\\ProductClient.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Services\\ProductClient.cs",
+              "RelativeToolTip": "OrderService\\Services\\ProductClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:49:31.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductClient.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Services\\IProductClient.cs",
+              "RelativeDocumentMoniker": "OrderService\\Services\\IProductClient.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Services\\IProductClient.cs",
+              "RelativeToolTip": "OrderService\\Services\\IProductClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:49:15.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Dtos\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "OrderService\\Dtos\\CreateOrderRequest.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Dtos\\CreateOrderRequest.cs",
+              "RelativeToolTip": "OrderService\\Dtos\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:48:04.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "OrderService\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Models\\OrderItem.cs",
+              "RelativeToolTip": "OrderService\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:44:49.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "OrderService\\Models\\Order.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\OrderService\\Models\\Order.cs",
+              "RelativeToolTip": "OrderService\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:44:27.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductService\\Models\\Product.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Models\\Product.cs",
+              "RelativeToolTip": "ProductService\\Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:46:27.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ProductService\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ProductService\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:46:16.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductService\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\ProductService\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductService\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwEMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:46:07.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Helpers\\PasswordHasher.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "HelloWord\\Helpers\\PasswordHasher.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:34.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JwtMiddleware.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Middleware\\JwtMiddleware.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Middleware\\JwtMiddleware.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Middleware\\JwtMiddleware.cs",
+              "RelativeToolTip": "HelloWord\\Middleware\\JwtMiddleware.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAADwv1IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:35.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Models\\User.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Models\\User.cs",
+              "RelativeToolTip": "HelloWord\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:37.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "HelloWord\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:36.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\appsettings.json",
+              "RelativeDocumentMoniker": "HelloWord\\appsettings.json",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\appsettings.json",
+              "RelativeToolTip": "HelloWord\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T12:39:38.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Program.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Program.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Program.cs",
+              "RelativeToolTip": "HelloWord\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:46.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Helpers\\JwtService.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Helpers\\JwtService.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Helpers\\JwtService.cs",
+              "RelativeToolTip": "HelloWord\\Helpers\\JwtService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:29.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HashHelpers.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Helpers\\HashHelpers.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Helpers\\HashHelpers.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Helpers\\HashHelpers.cs",
+              "RelativeToolTip": "HelloWord\\Helpers\\HashHelpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:28.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "HelloWord\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvysAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:27.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "HelloWord\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:23.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HelloController.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Controllers\\HelloController.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Controllers\\HelloController.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Controllers\\HelloController.cs",
+              "RelativeToolTip": "HelloWord\\Controllers\\HelloController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:22.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "HelloWord\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "HelloWord\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwDwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:21.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "HelloWord\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\Properties\\launchSettings.json",
+              "RelativeToolTip": "HelloWord\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T12:39:14.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "HelloWord\\WeatherForecast.cs",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\WeatherForecast.cs",
+              "RelativeToolTip": "HelloWord\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:39:45.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HelloWord.http",
+              "DocumentMoniker": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\HelloWord.http",
+              "RelativeDocumentMoniker": "HelloWord\\HelloWord.http",
+              "ToolTip": "D:\\ASP_SOA\\BTH1\\HelloWord\\HelloWord\\HelloWord.http",
+              "RelativeToolTip": "HelloWord\\HelloWord.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-23T12:39:39.997Z"
             }
           ]
         },
